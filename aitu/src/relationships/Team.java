@@ -1,25 +1,17 @@
 package relationships;
 
-import java.util.ArrayList;
-import java.util.List;
-
-// Aggregation: a Team HAS Players, but they are created outside of it
 public class Team {
-    private final String name;
-    private final List<Player> players = new ArrayList<>();
+    private String name;
+    private Player player1;
+    private Player player2;
 
-    public Team(String name) {
+    public Team(String name, Player player1, Player player2){
         this.name = name;
+        this.player1 = player1;
+        this.player2 = player2;
     }
 
-    public void addPlayer(Player player) {
-        players.add(player);
-    }
-
-    public void printInfo() {
-        System.out.println("Team " + name + ":");
-        for (Player player : players) {
-            System.out.println("- " + player.getName());
-        }
+    public void info(){
+        System.out.println("Team " + name + ": " + player1.name + ", " + player2.name);
     }
 }

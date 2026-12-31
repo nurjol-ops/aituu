@@ -1,19 +1,9 @@
 package relationships;
 
 public class Room {
-    private final String name;
-    private final double area;
+    String name;
 
-    public Room(String name, double area) {
+    public Room(String name){
         this.name = name;
-        this.area = area;
-    }
-
-    public String getName() {
-        return name;
-    }
-
-    public double getArea() {
-        return area;
     }
 }
